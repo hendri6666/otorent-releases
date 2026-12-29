@@ -1,2 +1,2 @@
-# otorent-release
+# otorent-releases
 update apk
